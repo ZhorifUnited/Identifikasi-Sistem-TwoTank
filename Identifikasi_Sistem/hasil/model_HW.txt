@@ -1,0 +1,29 @@
+  <a href="matlab:helpPopup('idnlhw')" style="font-weight:bold">idnlhw</a> with properties:
+
+                    nb: 1
+                    nf: 2
+                    nk: 3
+                     B: {[0 0 0 1]}
+                 Bfree: 1
+                     F: {[1 -1.6875 0.6947]}
+                 Ffree: 1
+     InputNonlinearity: [1×1 idPiecewiseLinear]
+    OutputNonlinearity: [1×1 idPiecewiseLinear]
+           LinearModel: [1×1 idpoly]
+         Normalization: [1×1 struct]
+          TimeVariable: 't'
+         NoiseVariance: 2.9537e-04
+             InputName: {'u'}
+             InputUnit: {'V'}
+            InputGroup: [1×1 struct]
+            OutputName: {'y'}
+            OutputUnit: {'m'}
+           OutputGroup: [1×1 struct]
+                 Notes: [0×1 string]
+              UserData: []
+                  Name: ''
+                    Ts: 0.2000
+              TimeUnit: 'seconds'
+                Report: [1×1 idresults.nlarxhw]
+
+

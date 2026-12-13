@@ -1,0 +1,24 @@
+
+mdl =
+Discrete-time ARX model: A(z)y(t) = B(z)u(t) + e(t)                                                                                                                     
+  A(z) = 1 - 0.4143 (+/- 0.03176) z^-1 - 0.3658 (+/- 0.03398) z^-2 - 0.1693 (+/- 0.03386) z^-3 - 0.01265 (+/- 0.03098) z^-4                                             
+                                                                                                                                                                        
+                                                                                                                                                                        
+  B(z) = 0.001197 (+/- 0.000555) z^-3 + 3.9e-05 (+/- 0.0007832) z^-4 - 0.0003006 (+/- 0.0007831) z^-5 - 0.0001684 (+/- 0.0007678) z^-6 + 0.0008701 (+/- 0.0007517) z^-7 
+                                                                                                                                    + 0.001182 (+/- 0.0005495) z^-8     
+                                                                                                                                                                        
+Sample time: 0.2 seconds
+  
+Parameterization:
+   Polynomial orders:   na=4   nb=6   nk=3
+   Number of free coefficients: 10
+   Use "polydata", "getpvec", "getcov" for parameters and their uncertainties.
+
+Status:                                                     
+Estimated using ARX on time domain data "Sistem dua tangki".
+Fit to estimation data: 96.65% (prediction focus)           
+FPE: 3.698e-05, MSE: 3.582e-05                              
+More information in model's "Report" property.
+ 
+<a href="matlab:if exist('mdl','var'), if isa(mdl,'idpoly'), disp(' '); disp(get(mdl)), else disp(' '); disp('Unable to display properties for variable mdl because it is no longer a/an idpoly object.');, end, else matlab.graphics.internal.getForDisplay('mdl'), end">Model Properties</a>
+

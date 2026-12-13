@@ -1,0 +1,49 @@
+
+mdl =
+  Discrete-time identified state-space model:
+    x(t+Ts) = A x(t) + B u(t) + K e(t)
+       y(t) = C x(t) + D u(t) + e(t)
+ 
+  A = 
+                        x1                   x2
+   x1                    0                    1
+   x2  -0.9147 +/- 0.03403    1.913 +/- 0.03491
+ 
+  B = 
+                             u
+   x1  0.0004741 +/- 0.0004465
+   x2  0.0005763 +/- 0.0003774
+ 
+  C = 
+      x1  x2
+   y   1   0
+ 
+  D = 
+      u
+   y  0
+ 
+  K = 
+       y
+   x1  0
+   x2  0
+ 
+Sample time: 0.2 seconds
+
+Parameterization:
+   CANONICAL form with indices: 2.
+   Feedthrough: none
+   Disturbance component: none
+   Number of free coefficients: 4
+   Use "idssdata", "getpvec", "getcov" for parameters and their uncertainties.
+
+Status:                                                       
+Termination condition: Near (local) minimum, (norm(g) < tol)..
+Number of iterations: 20, Number of function evaluations: 197 
+                                                              
+Estimated using SSEST on time domain data "Sistem dua tangki".
+Fit to estimation data: 79.29%                                
+FPE: 0.001384, MSE: 0.001367                                  
+More information in model's "Report" property.
+ 
+<a href="matlab:if exist('mdl','var'), if isa(mdl,'idss'), disp(' '); disp(get(mdl)), else disp(' '); disp('Unable to display properties for variable mdl because it is no longer a/an idss object.');, end, else matlab.graphics.internal.getForDisplay('mdl'), end">Model Properties</a>
+
