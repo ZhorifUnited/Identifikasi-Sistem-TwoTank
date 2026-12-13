@@ -47,7 +47,7 @@ Semua model dinilai dengan FIT simulasi bebas: FIT = 100 (1 − ‖y − ŷ‖ /
 ## Cara menjalankan
 
 1. Buka MATLAB (disarankan R2021b ke atas) dengan System Identification Toolbox.
-2. Pindah ke folder repo ini.
+2. Pindah ke folder Identifikasi_Sistem.
 3. Jalankan `Identifikasi_TwoTank.m`.
 
 Waktu jalan sekitar beberapa menit. Semua keluaran tersimpan di folder `hasil/`:
