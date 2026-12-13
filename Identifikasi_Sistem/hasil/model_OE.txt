@@ -1,0 +1,25 @@
+
+mdl =
+Discrete-time OE model: y(t) = [B(z)/F(z)]u(t) + e(t)            
+  B(z) = 0.0002259 (+/- 9.45e-05) z^-3                           
+                                                                 
+  F(z) = 1 - 1.874 (+/- 0.05279) z^-1 + 0.8771 (+/- 0.05165) z^-2
+                                                                 
+Sample time: 0.2 seconds
+  
+Parameterization:
+   Polynomial orders:   nb=1   nf=2   nk=3
+   Number of free coefficients: 3
+   Use "polydata", "getpvec", "getcov" for parameters and their uncertainties.
+
+Status:                                                       
+Termination condition: Near (local) minimum, (norm(g) < tol)..
+Number of iterations: 5, Number of function evaluations: 17   
+                                                              
+Estimated using OE on time domain data "Sistem dua tangki".   
+Fit to estimation data: 79.21%                                
+FPE: 0.001393, MSE: 0.001379                                  
+More information in model's "Report" property.
+ 
+<a href="matlab:if exist('mdl','var'), if isa(mdl,'idpoly'), disp(' '); disp(get(mdl)), else disp(' '); disp('Unable to display properties for variable mdl because it is no longer a/an idpoly object.');, end, else matlab.graphics.internal.getForDisplay('mdl'), end">Model Properties</a>
+
